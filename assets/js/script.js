@@ -23,7 +23,7 @@ const projetos = [
     imagens: [
       ["remote-001", "Tela de login"],
       ["remote-002", "Tela principal"],
-      ["remote-003", "Menu lateral"]
+      ["remote-003", "Menu lateral"],
       ["remote-004", "Acessos remotos: equipamentos online e offline"],
     ]
   },
