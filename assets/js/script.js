@@ -71,7 +71,7 @@ function criar(tag, classe, texto) {
 }
 
 function caminho(nome) {
-  return "../assets/img/" + nome + ".webp";
+  return "assets/img/" + nome + ".webp";
 }
 
 function montarProjeto(projeto) {
